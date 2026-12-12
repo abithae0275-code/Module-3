@@ -11,7 +11,15 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 
 ## 🧾 Program
 Add code here
+~~~
+x = ('a', 'n', 'b', 5, 8, 10)
+
+print('n' in x)
+print(8 in x)
+~~~
 
 ## Output
+<img width="307" height="107" alt="image" src="https://github.com/user-attachments/assets/8b04eb13-09c6-42d7-968f-10beec81172e" />
 
 ## Result
+Tthe Python program to check whether the elements 'n' and 8 exist in a tuple using the in operator was executed successfully.
